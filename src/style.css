@@ -1,0 +1,73 @@
+/* Global page background */
+body {
+  background: #f5f7fa; /* soft light background */
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Wrapper for Login, Register, Account pages */
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;               /* ← Fixes card touching edges */
+  box-sizing: border-box;
+}
+
+/* Main card size + clean UI */
+.auth-card {
+  width: 420px;
+  max-width: 100%;
+  border-radius: 10px !important;
+}
+
+/* Make form labels clean and bold */
+label {
+  font-weight: 500;
+}
+
+/* Buttons spacing */
+button {
+  font-weight: 500;
+}
+
+/* Alert spacing */
+.alert {
+  margin-bottom: 15px;
+}
+
+/* Input focus styling */
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 4px rgba(13, 110, 253, 0.4);
+}
+
+/* Password rule checklist */
+.small {
+  line-height: 1.3;
+}
+
+/* Input group (password eye button) */
+.input-group .btn {
+  border-left: none;
+}
+
+/* Shadow consistency for all cards */
+.card.shadow {
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.08) !important;
+}
+
+/* Navbar spacing */
+.navbar {
+  padding: 12px 20px !important;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 450px) {
+  .auth-card {
+    width: 100%;
+    padding: 20px !important;
+  }
+}
